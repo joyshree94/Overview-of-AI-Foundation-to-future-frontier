@@ -1,10 +1,6 @@
 # Artificial Intelligence: From Foundations to Future Frontiers
 
-*Working manuscript · Version 0.1*
-
-This book organizes my current AI research preparation into five parts, covering the AI landscape, evolution and future directions, software architectures, industrial applications, and my research interests and experience. The initial text is drawn from my thesis preparation document. Topics will be expanded as the manuscript develops.
-
-> Draft for private study. Academic references, time-sensitive claims and collaborative research permissions require review before public release.
+This documentation is an ongoing initiative to explore and organize knowledge in Artificial Intelligence, covering its foundations, technological advancements, software architectures, industrial applications and emerging research directions.
 
 ## Table of Contents
 
